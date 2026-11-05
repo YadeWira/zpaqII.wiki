@@ -47,5 +47,6 @@ registers, flags, pc, H, M, R and the output after **every** input byte:
 
 ## Next
 
-Native fast paths for recognised PCOMPs (with 2.4), JIT batching,
+Native fast paths for recognised PCOMPs (the LZ77/BWT/E8E9 postprocessors of
+7.15's own methods), JIT batching,
 superinstructions, a compile cache, and W^X for the generated code page.

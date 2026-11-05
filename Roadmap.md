@@ -8,7 +8,7 @@ order. Every one keeps the archive readable by plain zpaq 7.15.
 | 2.1 | parallel fragmenter (`-turbo`) and hardware SHA | **done** (SHA-NI on x86; the ARM64 block function is pending) |
 | 2.2 | exit codes (`-strict`) and `-715` | **done** |
 | 2.3 | configurable integrity: `-hash`, `check`, list export/import | **done** |
-| 2.4 | external codecs with a ZPAQL decoder per block (zstd, LZ4) | not started |
+| ~~2.4~~ | ~~external codecs with a ZPAQL decoder per block (`-ma`)~~ | **discarded**: zpaqII keeps only 7.15's own `-m` methods ([ADR-006](https://github.com/YadeWira/zpaqII/blob/master/docs/DECISIONS.md)) |
 | 2.5 | optional platform extras (sector imaging, ADS/ACLs, ZFS, authenticated container, SFTP) | only on demand |
 
 ## Ideas for later
